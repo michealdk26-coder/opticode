@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn why screens hurt your eyes, what blue light does to students, and how OptiCode glasses protect you. Eye health guide for Nigerian students.">
+    <meta name="keywords" content="blue light effects, digital eye strain, eye health students Nigeria, protect eyes screen time">
+    <meta property="og:title" content="Eye Health Education — OptiCode">
+    <meta property="og:description" content="8+ hours of screen time causes fatigue, headaches and poor sleep. Learn how to protect your eyes while studying and coding.">
+    <meta property="og:type" content="article">
+    <title>Eye Health Education | OptiCode Nigeria</title>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👓</text></svg>">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* ── Education page styles ── */
+        .edu-top {
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            padding: 90px 0 70px;
+            overflow: hidden;
+        }
+        .edu-top h1 { line-height: 1.2; }
+        .edu-top .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            color: #fff;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 50px;
+            margin-bottom: 20px;
+        }
+        .edu-top-img {
+            border-radius: 16px;
+            box-shadow: 0 30px 70px rgba(0,0,0,0.4);
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+        }
+        .num-tag {
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 12px;
+            padding: 14px 20px;
+            color: #fff;
+            text-align: center;
+        }
+        .num-tag .big-num {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #5bc4f5;
+            display: block;
+            line-height: 1;
+        }
+        .num-tag .num-desc {
+            font-size: 0.78rem;
+            opacity: 0.8;
+            margin-top: 4px;
+            display: block;
+        }
+
+        /* Problem section */
+        .issues-part { background: #f8fafc; }
+        .issue-box {
+            background: #fff;
+            border-radius: 16px;
+            padding: 32px 28px;
+            height: 100%;
+            border: 1px solid #e8edf2;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .issue-box:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.1);
+        }
+        .issue-icon {
+            font-size: 2.4rem;
+            margin-bottom: 18px;
+            display: block;
+        }
+        .issue-box h5 { font-weight: 700; font-size: 1.1rem; margin-bottom: 10px; }
+        .issue-box p { color: #64748b; font-size: 0.95rem; line-height: 1.7; margin: 0; }
+
+        /* How it works */
+        .steps-part { background: #fff; }
+        .step-row { display: flex; gap: 20px; align-items: flex-start; margin-bottom: 32px; }
+        .step-num {
+            min-width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #0f2027;
+            color: #fff;
+            font-weight: 800;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .step-row h5 { font-weight: 700; margin-bottom: 6px; }
+        .step-row p { color: #64748b; margin: 0; font-size: 0.95rem; line-height: 1.7; }
+        .light-bar {
+            height: 10px;
+            border-radius: 5px;
+            background: linear-gradient(90deg, #5bc4f5 0%, #2563eb 50%, #7c3aed 100%);
+            margin-bottom: 6px;
+        }
+
+        /* Solution section */
+        .products-part { background: #fff; }
+        .prod-box {
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #e8edf2;
+            height: 100%;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .prod-box:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.1);
+        }
+        .prod-box img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .prod-box-body { padding: 24px; }
+        .prod-box-body h5 { font-weight: 700; margin-bottom: 10px; }
+        .prod-box-body p { color: #64748b; font-size: 0.93rem; line-height: 1.7; margin: 0; }
+        .prod-tag {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+        }
+
+        /* Benefits section */
+        .perks-part { background: #f0f4f8; }
+        .perk-box {
+            background: #fff;
+            border-radius: 16px;
+            padding: 28px 24px;
+            height: 100%;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            border: 1px solid rgba(0,0,0,0.06);
+        }
+        .perk-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 36px rgba(0,0,0,0.1);
+        }
+        .perk-icon {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 14px;
+        }
+        .perk-box h5 { font-weight: 700; margin-bottom: 8px; font-size: 1rem; }
+        .perk-box p { color: #64748b; font-size: 0.9rem; line-height: 1.65; margin: 0; }
+
+        /* Rule box */
+        .rule-wrap {
+            background: linear-gradient(135deg, #0f2027, #2c5364);
+            border-radius: 20px;
+            padding: 40px;
+            color: #fff;
+        }
+        .rule-col {
+            text-align: center;
+            padding: 20px;
+        }
+        .rule-col .rule-val {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #5bc4f5;
+            line-height: 1;
+        }
+        .rule-col .rule-txt { font-size: 0.85rem; opacity: 0.8; margin-top: 6px; }
+        .rule-sep { width: 1px; background: rgba(255,255,255,0.2); align-self: stretch; }
+
+        /* Testimonial */
+        .quote-box {
+            background: rgba(255,255,255,0.12);
+            border-left: 4px solid #5bc4f5;
+            border-radius: 0 12px 12px 0;
+            padding: 20px 24px;
+            color: #fff;
+        }
+        .quote-box blockquote { font-size: 1rem; font-style: italic; margin: 0 0 10px; line-height: 1.7; }
+        .quote-box cite { font-size: 0.85rem; opacity: 0.75; }
+
+        /* CTA */
+        .edu-bottom { background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%); }
+
+        /* Fade-up animation */
+        .show-up { opacity: 0; transform: translateY(28px); transition: opacity 0.55s ease, transform 0.55s ease; }
+        .show-up.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">OptiCode</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation" title="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="education.html">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="edu-top">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="hero-badge">Eye Health for Students</span>
+                    <h1 class="display-5 fw-bold text-white mb-4 show-up">
+                        Your Eyes Work Harder Than You Think — Protect Them While You Learn and Code
+                    </h1>
+                    <p class="lead mb-5 show-up" style="color:rgba(255,255,255,0.8); transition-delay:0.1s;">
+                        8+ hours of screen time can cause fatigue, headaches, poor focus, and even affect your sleep.
+                        OptiCode glasses reduce eye strain and help you stay sharp — whether you're writing code, attending
+                        online classes, or reading through the night.
+                    </p>
+                    <div class="row g-3 mb-5 show-up" style="transition-delay:0.2s;">
+                        <div class="col-4">
+                            <div class="num-tag">
+                                <span class="big-num">8h+</span>
+                                <span class="num-desc">Daily screen time for students</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="num-tag">
+                                <span class="big-num">95%</span>
+                                <span class="num-desc">Blue light blocked by OptiCode</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="num-tag">
+                                <span class="big-num">3×</span>
+                                <span class="num-desc">More blink rate with protection</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="show-up" style="transition-delay:0.3s;">
+                        <a href="shop.html" class="btn btn-light btn-lg px-5 me-3 fw-semibold">Shop Glasses Now</a>
+                        <a href="#issues-part" class="btn btn-outline-light btn-lg px-4">Learn More ↓</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 show-up" style="transition-delay:0.15s;">
+                    <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=700&h=460&fit=crop&q=80"
+                         alt="Student studying with laptop"
+                         class="edu-top-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="issues-part" class="issues-part section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-7 mx-auto text-center">
+                    <span class="hero-badge" style="background:#e0f2fe; color:#0369a1;">The Problem</span>
+                    <h2 class="section-title fw-bold mt-3 mb-3">Why Screens Hurt Your Eyes</h2>
+                    <p class="text-muted lead">
+                        Your phone, laptop, and monitor are constantly firing blue light directly at your eyes.
+                        Over time, the damage adds up — and most students don't even notice until it's affecting their grades.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-3">
+                    <div class="issue-box show-up">
+                        <span class="issue-icon">💡</span>
+                        <h5>Blue Light Exposure</h5>
+                        <p>
+                            Screens emit high-energy blue light (380–500nm) that passes straight through the eye's lens and bombards your retina.
+                            Unlike sunlight, you stare at screens just centimetres away — for hours at a time.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="issue-box show-up" style="transition-delay:0.1s;">
+                        <span class="issue-icon">🎯</span>
+                        <h5>Focusing Fatigue</h5>
+                        <p>
+                            Your eye muscles constantly contract to keep text sharp on a screen. Unlike reading a book, screens flicker and
+                            lack the sharp contrast your eyes need — causing the ciliary muscles to overwork and tire out.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="issue-box show-up" style="transition-delay:0.2s;">
+                        <span class="issue-icon">💧</span>
+                        <h5>Dryness &amp; Irritation</h5>
+                        <p>
+                            When focused on a screen, people blink up to 66% less than normal. Less blinking means less natural lubrication,
+                            leading to dry, red, itchy eyes — a tell-tale sign of digital eye strain.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="issue-box show-up" style="transition-delay:0.3s;">
+                        <span class="issue-icon">⚠️</span>
+                        <h5>Long-Term Impact</h5>
+                        <p>
+                            Years of unprotected screen exposure have been linked to accelerated myopia (short-sightedness) development,
+                            disrupted melatonin production, and cumulative retinal stress that builds silently over time.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+    <section class="steps-part section-padding" style="background:#fff;">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 show-up">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=620&h=480&fit=crop&q=80"
+                         alt="Student experiencing eye strain"
+                         class="img-fluid rounded-4 shadow">
+                </div>
+                <div class="col-lg-6">
+                    <span class="hero-badge" style="background:#fef3c7; color:#92400e;">Did You Know?</span>
+                    <h2 class="fw-bold mt-3 mb-4 show-up">What Actually Happens Inside Your Eyes</h2>
+
+                    <div class="step-row show-up" style="transition-delay:0.05s;">
+                        <div class="step-num">1</div>
+                        <div>
+                            <h5>Blue light enters and scatters</h5>
+                            <p>Unlike longer wavelengths, blue light doesn't focus cleanly on the retina. It scatters, creating visual noise — the reason text on screens can feel slightly blurry or uncomfortable after hours of reading.</p>
+                        </div>
+                    </div>
+
+                    <div class="step-row show-up" style="transition-delay:0.1s;">
+                        <div class="step-num">2</div>
+                        <div>
+                            <h5>Your brain works overtime</h5>
+                            <p>To compensate for the scattered light, your brain constantly tries to sharpen and stabilise the image. This sustained mental effort is a major reason you feel exhausted after just a few hours of screen work.</p>
+                        </div>
+                    </div>
+
+                    <div class="step-row show-up" style="transition-delay:0.15s;">
+                        <div class="step-num">3</div>
+                        <div>
+                            <h5>Melatonin production drops</h5>
+                            <p>Evening screen use suppresses melatonin — the hormone that signals your body to sleep. This is why studying late on a laptop makes it harder to fall asleep, and why you often feel unrefreshed the next morning.</p>
+                        </div>
+                    </div>
+
+                    <div class="step-row show-up" style="transition-delay:0.2s;">
+                        <div class="step-num">4</div>
+                        <div>
+                            <h5>Cumulative damage builds silently</h5>
+                            <p>On any single day, the impact feels minor. But across a three-year university degree — thousands of hours on screens — unprotected exposure gradually stresses the retina and can accelerate vision deterioration.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="products-part section-padding" style="background:#f8fafc;">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-7 mx-auto text-center">
+                    <span class="hero-badge" style="background:#d1fae5; color:#065f46;">The Solution</span>
+                    <h2 class="section-title fw-bold mt-3 mb-3">Affordable Protection That Works</h2>
+                    <p class="text-muted lead">
+                        OptiCode glasses are built around three layers of protection — each one targeting a different way screens damage your eyes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="prod-box show-up">
+                        <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=500&h=250&fit=crop&q=80"
+                             alt="Blue light filtration lens">
+                        <div class="prod-box-body">
+                            <span class="prod-tag">Layer 1</span>
+                            <h5>Blue Light Filtration</h5>
+                            <p>
+                                OptiCode lenses filter out up to 95% of harmful blue light in the 380–490nm range. You still see accurate colours
+                                — but the high-energy wavelengths that strain and tire your eyes are absorbed before they reach your retina.
+                                This directly reduces headaches, squinting, and that burning sensation behind the eyes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="prod-box show-up" style="transition-delay:0.1s;">
+                        <img src="https://images.unsplash.com/photo-1509695507497-903c140c43b0?w=500&h=250&fit=crop&q=80"
+                             alt="Anti-glare coating demo">
+                        <div class="prod-box-body">
+                            <span class="prod-tag">Layer 2</span>
+                            <h5>Anti-Glare Coating</h5>
+                            <p>
+                                A multi-layer anti-reflective coating eliminates glare from overhead lights, windows, and screen reflections.
+                                Less glare means your eyes don't need to work against competing reflections — text appears cleaner,
+                                contrast improves, and your reading speed and comprehension naturally go up.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="prod-box show-up" style="transition-delay:0.2s;">
+                        <img src="https://images.unsplash.com/photo-1556306535-0f09a537f0a3?w=500&h=250&fit=crop&q=80"
+                             alt="Lightweight comfortable frame">
+                        <div class="prod-box-body">
+                            <span class="prod-tag">Layer 3</span>
+                            <h5>Comfortable &amp; Lightweight</h5>
+                            <p>
+                                Made from flexible TR90 polymer, OptiCode frames weigh just 16g — you'll forget you're wearing them.
+                                Ergonomic temple tips and a balanced bridge prevent pressure points on your nose and ears, so you can
+                                study for 6+ hours without discomfort or the need to keep adjusting them.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    <section class="perks-part section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-7 mx-auto text-center">
+                    <span class="hero-badge" style="background:rgba(15,32,39,0.08); color:#0f2027;">Student Benefits</span>
+                    <h2 class="section-title fw-bold mt-3 mb-3">How Students Benefit from OptiCode</h2>
+                    <p class="text-muted lead">
+                        These aren't vague wellness claims — these are specific, everyday improvements students report
+                        after switching to OptiCode glasses.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="perk-box show-up">
+                        <span class="perk-icon">⚡</span>
+                        <h5>Stay Focused Longer</h5>
+                        <p>No more losing concentration at the 2-hour mark. Without constant eye discomfort pulling at your attention, you
+                        can stay in deep focus during long coding sessions, exams, and assignment marathons.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="perk-box show-up" style="transition-delay:0.1s;">
+                        <span class="perk-icon">🧠</span>
+                        <h5>Fewer Headaches</h5>
+                        <p>Many students blame stress for their headaches — but screen glare is often the real culprit.
+                        Filtering blue light and reducing glare cuts out a major trigger so you can study without
+                        that tension building behind your forehead.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="perk-box show-up" style="transition-delay:0.2s;">
+                        <span class="perk-icon">🌙</span>
+                        <h5>Better Sleep Quality</h5>
+                        <p>Wearing OptiCode during evening study sessions allows your brain to wind down naturally.
+                        Melatonin production resumes, you fall asleep faster, and you wake up actually refreshed
+                        — which means better memory retention and mental performance the next day.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="perk-box show-up" style="transition-delay:0.3s;">
+                        <span class="perk-icon">💰</span>
+                        <h5>Student-Friendly Price</h5>
+                        <p>Premium eye protection shouldn't require a premium budget. OptiCode starts at just ₦9,500 —
+                        less than a textbook — making professional-grade eye protection accessible to every
+                        Nigerian student, wherever you study.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="perk-box show-up" style="transition-delay:0.05s;">
+                        <span class="perk-icon">💻</span>
+                        <h5>Built for Coding</h5>
+                        <p>Programmers stare at high-contrast code on dark screens for hours. OptiCode coding-specific
+                        models are tuned for this — reducing the harsh contrast glare that makes your eyes ache
+                        after a long debugging session.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="perk-box show-up" style="transition-delay:0.15s;">
+                        <span class="perk-icon">📚</span>
+                        <h5>Exam Performance</h5>
+                        <p>Tired eyes mean a tired brain. Students who reduce eye strain during study periods report
+                        improved information retention and less mental fatigue during exams — giving you
+                        the edge when it matters most.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="perk-box show-up" style="transition-delay:0.25s;">
+                        <span class="perk-icon">🎮</span>
+                        <h5>Gaming Without Pain</h5>
+                        <p>Gaming-specific OptiCode models handle the rapid light changes, high frame rates, and vivid
+                        colours that make standard glasses insufficient. Extended gaming sessions become more
+                        comfortable and your reaction times stay sharp.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="perk-box show-up" style="transition-delay:0.35s;">
+                        <span class="perk-icon">🔄</span>
+                        <h5>30-Day Guarantee</h5>
+                        <p>We're confident you'll feel the difference within days. That's why every OptiCode purchase comes
+                        with a 30-day money-back guarantee. If your eyes don't feel better, we'll refund
+                        you — no questions asked.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="edu-bottom section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <h2 class="display-5 fw-bold text-white mb-4 show-up">
+                        Ready to Protect Your Eyes and Study Smarter?
+                    </h2>
+                    <p class="lead mb-5 show-up" style="color:rgba(255,255,255,0.8); transition-delay:0.1s;">
+                        Join thousands of Nigerian students who've already made the switch. Browse our full collection
+                        and find the pair that fits your lifestyle — from ₦9,500.
+                    </p>
+                    <div class="show-up" style="transition-delay:0.2s;">
+                        <a href="shop.html" class="btn btn-light btn-lg px-5 me-3 fw-semibold">Shop Glasses Now</a>
+                        <a href="contact.html" class="btn btn-outline-light btn-lg px-4">Ask a Question</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 show-up" style="transition-delay:0.15s;">
+                    <div class="quote-box mb-4">
+                        <blockquote>
+                            "I used to get headaches every evening after studying. After two weeks with OptiCode,
+                            I barely notice them anymore. My screen sessions feel half as tiring and I'm actually
+                            sleeping better — I wish I'd bought these in 100 level."
+                        </blockquote>
+                        <cite>— Tolu A., 300 Level Computer Science, UNILAG</cite>
+                    </div>
+                    <div class="quote-box">
+                        <blockquote>
+                            "As someone who codes for 10+ hours a day, eye fatigue was a real problem.
+                            The CodeMaster Pro genuinely changed my evenings. Less strain, more productivity."
+                        </blockquote>
+                        <cite>— Emeka O., Software Engineering Intern, Lagos</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">OptiCode</h5>
+                    <p class="footer-text">
+                        Affordable digital eye protection designed specifically for students.
+                    </p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="education.html">Education</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Categories</h5>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">Blue Light Glasses</a></li>
+                        <li><a href="shop.html">Reading Glasses</a></li>
+                        <li><a href="shop.html">Student Bundles</a></li>
+                        <li><a href="shop.html">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contact</h5>
+                    <ul class="footer-links">
+                        <li>michealdk26@gmail.com</li>
+                        <li>08149355727</li>
+                        <li>Mon-Fri: 9am-6pm WAT</li>
+                        <li>Lagos, Nigeria</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-copyright">
+                        &copy; 2026 OptiCode. All rights reserved. | Affordable eye protection for students.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">↑</button>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+    <script>
+        // Fade-up on scroll for education page
+        const fadeEls = document.querySelectorAll('.show-up');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        fadeEls.forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
+

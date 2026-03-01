@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OptiCode — Affordable blue light glasses for Nigerian students. Learn our story, mission, and why thousands of students trust us.">
+    <meta name="keywords" content="OptiCode story, affordable glasses Nigeria, student eyewear, eye protection Lagos">
+    <meta property="og:title" content="About OptiCode — We Help Students Protect Their Eyes">
+    <meta property="og:description" content="Our mission is to keep your vision safe and focus sharp, without breaking your budget.">
+    <meta property="og:type" content="website">
+    <title>About Us | OptiCode Nigeria</title>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👓</text></svg>">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* ── About page styles ── */
+        .top-wrap {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #3b82f6 100%);
+            padding: 90px 0 70px;
+            position: relative;
+            overflow: hidden;
+        }
+        .top-wrap::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.18);
+        }
+        .top-wrap .container { position: relative; z-index: 1; }
+        .top-wrap h1 { line-height: 1.2; }
+        .top-img {
+            border-radius: 16px;
+            box-shadow: 0 30px 70px rgba(0,0,0,0.35);
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+        }
+
+        /* Brand story */
+        .story-wrap { background: #fff; }
+        .story-pic {
+            border-radius: 16px;
+            box-shadow: 0 16px 48px rgba(0,0,0,0.12);
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+        }
+        .tag-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #eff6ff;
+            color: #1d4ed8;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 50px;
+            margin: 4px 4px 4px 0;
+        }
+        .tag-pill span { font-size: 1rem; }
+
+        /* Team / Founder */
+        .mentor-wrap { background: #f8fafc; }
+        .profile-card {
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            max-width: 340px;
+            margin: 0 auto;
+        }
+        .profile-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.14);
+        }
+        .profile-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+        .profile-card-body { padding: 24px; text-align: center; }
+        .profile-card-body h5 { font-weight: 700; margin-bottom: 4px; }
+        .profile-card-body .role {
+            font-size: 0.85rem;
+            color: #2563eb;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .profile-card-body p { font-size: 0.92rem; color: #64748b; line-height: 1.7; margin: 0; }
+
+        /* Why choose us */
+        .picks-wrap { background: #fff; }
+        .pick-box {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 32px 28px;
+            height: 100%;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .pick-box:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 40px rgba(37,99,235,0.12);
+            border-color: #bfdbfe;
+        }
+        .pick-icon {
+            font-size: 2.4rem;
+            display: block;
+            margin-bottom: 18px;
+        }
+        .pick-box h5 { font-weight: 700; margin-bottom: 10px; font-size: 1.05rem; }
+        .pick-box p { color: #64748b; font-size: 0.93rem; line-height: 1.7; margin: 0; }
+
+        /* Stats */
+        .numbers-bar { background: #1e3a8a; }
+        .num-col { text-align: center; padding: 20px; }
+        .num-col .num {
+            font-size: 2.4rem;
+            font-weight: 900;
+            color: #fff;
+            display: block;
+            line-height: 1;
+        }
+        .num-col .lbl {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.7);
+            margin-top: 6px;
+            display: block;
+        }
+
+        /* CTA */
+        .bottom-cta { background: #f0f4f8; }
+
+        /* Fade-up */
+        .show-up { opacity: 0; transform: translateY(28px); transition: opacity 0.55s ease, transform 0.55s ease; }
+        .show-up.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">OptiCode</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation" title="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="top-wrap">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <p class="text-uppercase fw-semibold mb-3 show-up" style="color:rgba(255,255,255,0.7); letter-spacing:1.5px; font-size:0.85rem;">Our Story</p>
+                    <h1 class="display-5 fw-bold text-white mb-4 show-up" style="transition-delay:0.05s;">
+                        We Help Students Protect Their Eyes, One Screen at a Time
+                    </h1>
+                    <p class="lead mb-5 show-up" style="color:rgba(255,255,255,0.82); transition-delay:0.1s;">
+                        At OptiCode, we understand the struggle of long study and coding hours. Our mission is to keep your
+                        vision safe and your focus sharp — without breaking your budget.
+                    </p>
+                    <div class="show-up" style="transition-delay:0.18s;">
+                        <a href="shop.html" class="btn btn-light btn-lg px-5 fw-semibold me-3">Shop Glasses Now</a>
+                        <a href="#our-story" class="btn btn-outline-light btn-lg px-4">Our Story ↓</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 show-up" style="transition-delay:0.12s;">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700&h=460&fit=crop&q=80"
+                         alt="Students working together"
+                         class="top-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="our-story" class="story-wrap section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 show-up">
+                    <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=620&h=500&fit=crop&q=80"
+                         alt="Student coding late at night"
+                         class="story-pic">
+                </div>
+                <div class="col-lg-7">
+                    <p class="text-uppercase fw-semibold mb-2 show-up" style="color:#2563eb; letter-spacing:1.5px; font-size:0.85rem;">How It Started</p>
+                    <h2 class="fw-bold mb-4 show-up" style="transition-delay:0.05s;">Our Story</h2>
+
+                    <p class="lead mb-4 show-up" style="transition-delay:0.08s;">
+                        OptiCode was born from a frustration every Nigerian student knows well. Long hours on screens for
+                        assignments, online classes, and coding projects — and eyes that felt burning, heavy, and strained
+                        by midnight. When we looked for a solution, everything quality cost ₦50,000 or more. That wasn't
+                        an option for a student.
+                    </p>
+                    <p class="mb-4 show-up" style="transition-delay:0.12s; color:#475569; line-height:1.8;">
+                        So we decided to build one ourselves. OptiCode started with a simple belief: every student deserves
+                        the same quality eye protection that professionals enjoy — at a price that actually fits a student
+                        budget. We partnered with manufacturers who share that vision, designed frames specifically for
+                        long screen sessions, and brought OptiCode to Nigerian students from ₦9,500.
+                    </p>
+                    <p class="mb-5 show-up" style="transition-delay:0.16s; color:#475569; line-height:1.8;">
+                        Today, over 5,000 students — from UNILAG lecture halls to Andela bootcamps — use OptiCode glasses
+                        every day. Each pair sold is proof that affordable doesn't have to mean inferior. And we're just
+                        getting started.
+                    </p>
+
+                    <div class="show-up" style="transition-delay:0.2s;">
+                        <p class="fw-bold mb-3" style="color:#1e293b;">What we stand for:</p>
+                        <div>
+                            <span class="tag-pill"><span>💰</span> Affordable &amp; Student-Friendly</span>
+                            <span class="tag-pill"><span>🔬</span> Problem-Solving &amp; Educational</span>
+                            <span class="tag-pill"><span>🛡️</span> Trusted &amp; Reliable</span>
+                            <span class="tag-pill"><span>🇳🇬</span> Built for Nigeria</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="numbers-bar section-padding">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <div class="col-6 col-md-3">
+                    <div class="num-col show-up">
+                        <span class="num">5,000+</span>
+                        <span class="lbl">Students Protected</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="num-col show-up" style="transition-delay:0.08s;">
+                        <span class="num">95%</span>
+                        <span class="lbl">Blue Light Blocked</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="num-col show-up" style="transition-delay:0.16s;">
+                        <span class="num">₦9,500</span>
+                        <span class="lbl">Starting Price</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="num-col show-up" style="transition-delay:0.24s;">
+                        <span class="num">4.9/5</span>
+                        <span class="lbl">Average Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="mentor-wrap section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 d-flex justify-content-center show-up">
+                    <div class="profile-card">
+                        <img src="https://edu.sqi.ng/wp-content/uploads/2021/02/ACA.jpg"
+                             alt="Adeyemi C. Aderinto - Founder, SQI College of ICT">
+                        <div class="profile-card-body">
+                            <h5>Adeyemi C. Aderinto</h5>
+                            <p class="role">Founder, SQI College of ICT</p>
+                            <p>
+                                "The future of Nigeria is being built on screens — and those building it must 
+                                protect themselves to keep building."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <p class="text-uppercase fw-semibold mb-2 show-up" style="color:#2563eb; letter-spacing:1.5px; font-size:0.85rem;">Words That Inspire Us</p>
+                    <h2 class="fw-bold mb-4 show-up" style="transition-delay:0.05s;">A Message from Someone Who Gets It</h2>
+                    <p class="lead mb-4 show-up" style="transition-delay:0.08s;">
+                        Adeyemi C. Aderinto has spent years turning Nigerian students into world-class developers
+                        through SQI College of ICT. He has watched thousands of young people sacrifice sleep,
+                        health, and comfort in pursuit of their tech careers — and he has always preached the same
+                        truth: <strong>taking care of yourself is not optional, it is part of the work.</strong>
+                    </p>
+                    <p class="mb-4 show-up" style="transition-delay:0.12s; color:#475569; line-height:1.8;">
+                        His message to every student is clear — the hours you put in front of a screen are an investment
+                        in your future. But that investment is wasted if your eyes are too strained to focus, too tired
+                        to learn, or too damaged to sustain the pace. The tools that protect you are just as important
+                        as the ones that teach you.
+                    </p>
+                    <p class="mb-5 show-up" style="transition-delay:0.16s; color:#475569; line-height:1.8;">
+                        At OptiCode, that philosophy is our foundation. I built this brand for the student who stays 
+                        up until 2am finishing a project, who attends back-to-back lectures on a small screen, who codes
+                        on weekends because they know where they're going. <strong style="color:#1e293b;">We exist to make
+                        sure your eyes keep up with your ambition.</strong>
+                    </p>
+                    <div class="show-up" style="transition-delay:0.2s;">
+                        <div class="p-4 rounded-3" style="background:#eff6ff; border-left:4px solid #2563eb;">
+                            <p class="mb-1" style="color:#1e3a8a; font-style:italic; font-size:1.05rem; line-height:1.7;">
+                                "Students today are building startups, learning to code, and competing globally —
+                                all from their screens. Protect your eyes. Protect your future."
+                            </p>
+                            <p class="mb-0 fw-semibold" style="color:#2563eb; font-size:0.88rem;">— Adeyemi C. Aderinto, SQI College of ICT</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="picks-wrap section-padding" style="background:#f8fafc;">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-7 mx-auto text-center">
+                    <p class="text-uppercase fw-semibold mb-2" style="color:#2563eb; letter-spacing:1.5px; font-size:0.85rem;">The OptiCode Difference</p>
+                    <h2 class="section-title fw-bold mt-2 mb-3">Why Students Choose Us</h2>
+                    <p class="text-muted lead">
+                        We're not just another eyewear brand. We're a student-focused solution built specifically
+                        for the Nigerian learning environment.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="pick-box show-up">
+                        <span class="pick-icon">💰</span>
+                        <h5>Affordable Protection</h5>
+                        <p>Starting from ₦9,500, OptiCode is designed to fit student allowances — not corporate salaries. Quality protection should never be a luxury.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="pick-box show-up" style="transition-delay:0.08s;">
+                        <span class="pick-icon">🔬</span>
+                        <h5>Scientifically Designed</h5>
+                        <p>Our lenses use UV400 + blue light filter technology targeting the 380–490nm range — the exact wavelengths that cause retinal strain and sleep disruption.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="pick-box show-up" style="transition-delay:0.16s;">
+                        <span class="pick-icon">🎓</span>
+                        <h5>Student-Friendly</h5>
+                        <p>Every product we make is tested and validated for student use — long lecture sessions, coding marathons, night reading, and online exams.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="pick-box show-up" style="transition-delay:0.24s;">
+                        <span class="pick-icon">🛡️</span>
+                        <h5>Backed by a Guarantee</h5>
+                        <p>Every OptiCode purchase comes with a 30-day money-back guarantee, 1-year frame warranty, and responsive support. We stand behind what we sell.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-lg-10 mx-auto show-up">
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <div class="d-flex align-items-start gap-3 p-3 bg-white rounded-3 border h-100">
+                                <div class="flex-shrink-0" style="font-size:1.5rem;">✓</div>
+                                <div>
+                                    <p class="fw-bold mb-1" style="color:#1e293b;">30-Day Returns</p>
+                                    <p class="text-muted small mb-0">Not satisfied? Full refund, no questions asked.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="d-flex align-items-start gap-3 p-3 bg-white rounded-3 border h-100">
+                                <div class="flex-shrink-0" style="font-size:1.5rem;">✓</div>
+                                <div>
+                                    <p class="fw-bold mb-1" style="color:#1e293b;">Free Lagos Delivery</p>
+                                    <p class="text-muted small mb-0">Free delivery within Lagos on all orders.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="d-flex align-items-start gap-3 p-3 bg-white rounded-3 border h-100">
+                                <div class="flex-shrink-0" style="font-size:1.5rem;">✓</div>
+                                <div>
+                                    <p class="fw-bold mb-1" style="color:#1e293b;">1-Year Warranty</p>
+                                    <p class="text-muted small mb-0">Every frame backed by a full year warranty.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="bottom-cta section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 fw-bold mb-4 show-up" style="color:#1e293b;">
+                        Join 5,000+ Students Who Already Protect Their Eyes
+                    </h2>
+                    <p class="lead mb-5 show-up" style="color:#475569; transition-delay:0.08s;">
+                        Browse our full collection of affordable, student-tested blue light glasses. 
+                        Find your pair and start studying without the strain.
+                    </p>
+                    <div class="show-up" style="transition-delay:0.16s;">
+                        <a href="shop.html" class="btn btn-primary btn-lg px-5 me-3 fw-semibold">Explore Our Glasses</a>
+                        <a href="contact.html" class="btn btn-outline-secondary btn-lg px-4">Talk to Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">OptiCode</h5>
+                    <p class="footer-text">Affordable digital eye protection designed specifically for students.</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="education.html">Education</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Categories</h5>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">Blue Light Glasses</a></li>
+                        <li><a href="shop.html">Reading Glasses</a></li>
+                        <li><a href="shop.html">Student Bundles</a></li>
+                        <li><a href="shop.html">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contact</h5>
+                    <ul class="footer-links">
+                        <li>michealdk26@gmail.com</li>
+                        <li>08149355727</li>
+                        <li>Mon-Fri: 9am-6pm WAT</li>
+                        <li>Lagos, Nigeria</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-copyright">
+                        &copy; 2026 OptiCode. All rights reserved. | Affordable eye protection for students.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">↑</button>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+    <script>
+        const fadeEls = document.querySelectorAll('.show-up');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        fadeEls.forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

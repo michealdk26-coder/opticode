@@ -1,0 +1,135 @@
+/* Contact Page Specific Styles */
+
+/* Contact Form */
+.contact-form .form-control,
+.contact-form .form-select {
+    border-radius: var(--radius-md);
+    border: 2px solid #e2e8f0;
+    padding: 0.75rem;
+    transition: var(--transition-fast);
+}
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.contact-form .is-invalid {
+    border-color: #dc2626;
+}
+
+/* Contact Methods */
+.contact-method {
+    padding: 1.5rem;
+    background: var(--bg-light);
+    border-radius: var(--radius-lg);
+    transition: var(--transition-smooth);
+}
+
+.contact-method:hover {
+    background: var(--bg-white);
+    box-shadow: var(--shadow-sm);
+}
+
+/* FAQ Section */
+.faq-list {
+    list-style: none;
+    padding: 0;
+}
+
+.faq-list li {
+    margin-bottom: 0.75rem;
+}
+
+.faq-list a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    transition: var(--transition-fast);
+}
+
+.faq-list a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* Accordion Styles */
+.faq-section .accordion-item {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: var(--radius-md) !important;
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+
+.faq-section .accordion-button {
+    font-weight: 600;
+    font-size: 1.05rem;
+    padding: 1.25rem 1.5rem;
+    color: var(--text-dark);
+    background: white;
+    border: none;
+}
+
+.faq-section .accordion-button:not(.collapsed) {
+    background: var(--bg-light);
+    color: var(--primary-blue);
+    box-shadow: none;
+}
+
+.faq-section .accordion-button:focus {
+    box-shadow: none;
+    border-color: transparent;
+}
+
+.faq-section .accordion-body {
+    padding: 1.25rem 1.5rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    background: white;
+}
+
+.accordion-item {
+    border: none;
+    margin-bottom: 1rem;
+    border-radius: var(--radius-lg) !important;
+    overflow: hidden;
+}
+
+.accordion-button {
+    background: var(--bg-white);
+    color: var(--text-dark);
+    font-weight: 600;
+    border: 2px solid #e2e8f0;
+    padding: 1rem 1.5rem;
+}
+
+.accordion-button:not(.collapsed) {
+    background: var(--primary-blue);
+    color: var(--text-light);
+    border-color: var(--primary-blue);
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+.accordion-body {
+    background: var(--bg-light);
+    padding: 1.5rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .faq-section .accordion-button {
+        font-size: 0.95rem;
+        padding: 1rem;
+    }
+
+    .faq-section .accordion-body {
+        padding: 1rem;
+    }
+
+    .contact-method {
+        margin-bottom: 1rem;
+    }
+}

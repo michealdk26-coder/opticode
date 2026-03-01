@@ -1,0 +1,118 @@
+/* About Page Specific Styles */
+
+/* Stat Boxes */
+.stat-box {
+    padding: 2rem;
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--primary-blue);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+/* Badge Items */
+.badge-item {
+    text-align: center;
+}
+
+.badge-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--primary-blue);
+    color: var(--text-light);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Trust Badges */
+.trust-badges {
+    padding: 1.5rem 0;
+}
+
+.trust-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: white;
+    border-radius: var(--radius-md);
+    transition: var(--transition-smooth);
+}
+
+.trust-badge:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+}
+
+.trust-icon {
+    font-size: 1.75rem;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.trust-badge small {
+    font-weight: 500;
+    color: var(--text-dark);
+    text-align: center;
+    line-height: 1.4;
+}
+
+/* Feature Cards */
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.feature-item {
+    display: flex;
+    gap: 1rem;
+}
+
+.feature-icon {
+    width: 32px;
+    height: 32px;
+    background: var(--primary-blue);
+    color: var(--text-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .stat-number {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .trust-badge {
+        padding: 0.75rem;
+    }
+
+    .trust-icon {
+        font-size: 1.5rem;
+    }
+
+    .trust-badge small {
+        font-size: 0.75rem;
+    }
+}
